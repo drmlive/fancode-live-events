@@ -1,7 +1,7 @@
 {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "11:46:36 PM 09-12-2026",
+    "last update time": "11:57:05 PM 09-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -28,18 +28,6 @@
             "startTime": "12:30:00 AM 10-12-2026"
         },
         {
-            "event_category": "Football",
-            "match_id": 4250025,
-            "title": "Southampton F.C. vs Burnley (EFL Championship 2026-27)",
-            "match_name": "Southampton F.C. vs Burnley",
-            "event_name": "EFL Championship 2026-27",
-            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250025_52993_SOU_BUR_fc-web.jpg",
-            "team_1": "Southampton F.C.",
-            "team_2": "Burnley",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 AM 10-12-2026"
-        },
-        {
             "event_category": "Cricket",
             "match_id": 4250655,
             "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
@@ -50,6 +38,18 @@
             "team_2": "Bangladesh",
             "status": "UPCOMING",
             "startTime": "09:30:00 PM 10-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4250025,
+            "title": "Southampton F.C. vs Burnley (EFL Championship 2026-27)",
+            "match_name": "Southampton F.C. vs Burnley",
+            "event_name": "EFL Championship 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4250025_52993_SOU_BUR_fc-web.jpg",
+            "team_1": "Southampton F.C.",
+            "team_2": "Burnley",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 AM 10-12-2026"
         },
         {
             "event_category": "Cricket",
@@ -398,6 +398,30 @@
             "team_2": "Al-Fateh SC",
             "status": "UPCOMING",
             "startTime": "05:10:00 PM 11-12-2026"
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249868,
+            "title": "Adelaide United vs Macarthur (A-League 2026-27)",
+            "match_name": "Adelaide United vs Macarthur",
+            "event_name": "A-League 2026-27",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/4249868_53101_ADL_MAC_fc-Web_1792223293027.jpg",
+            "team_1": "Adelaide United",
+            "team_2": "Macarthur",
+            "status": "UPCOMING",
+            "startTime": "02:10:00 PM 11-12-2026"
+        },
+        {
+            "event_category": "Badminton",
+            "match_id": 4251343,
+            "title": "Court 1 vs China (HSBC BWF World Tour Finals China 2026)",
+            "match_name": "Court 1",
+            "event_name": "HSBC BWF World Tour Finals China 2026",
+            "src": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+            "team_1": "Court 1",
+            "team_2": "China",
+            "status": "UPCOMING",
+            "startTime": "02:30:00 PM 11-12-2026"
         }
     ]
 }
